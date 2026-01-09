@@ -1,0 +1,195 @@
+/* 🎨 Warna Dasar dan Font */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f6f3; /* cream lembut */
+  color: #4a4a4a;
+  scroll-behavior: smooth;
+  line-height: 1.7;
+}
+
+/* 🦋 Bagian Hero */
+.hero {
+  background: linear-gradient(135deg, #fceabb, #f8b500);
+  text-align: center;
+  padding: 120px 20px;
+  border-bottom: 5px solid #f6d365;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  top: -80px;
+  left: -80px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  bottom: -100px;
+  right: -100px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+}
+
+.hero img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 25px;
+  border: 5px solid #fff;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease;
+}
+
+.hero img:hover {
+  transform: scale(1.05);
+}
+
+.hero h1 {
+  font-weight: 700;
+  color: #2c2c2c;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  color: #555;
+}
+
+/* 🌷 Tombol Utama */
+.btn-main {
+  background-color: #f8b500;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(248, 181, 0, 0.3);
+}
+
+.btn-main:hover {
+  background-color: #e29d00;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(248, 181, 0, 0.4);
+}
+
+/* 📄 Bagian CV */
+section#cv {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  padding: 60px 40px;
+  margin-top: 80px;
+  transition: transform 0.3s ease;
+}
+
+section#cv:hover {
+  transform: translateY(-5px);
+}
+
+section#cv h2 {
+  font-weight: 700;
+  color: #3e3e3e;
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+section#cv h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #f8b500;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+
+/* 🧾 Subjudul CV */
+section#cv h4 {
+  font-weight: 600;
+  color: #f8b500;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ✨ Teks dan List */
+section#cv p, section#cv ul {
+  color: #5a5a5a;
+}
+
+section#cv ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+section#cv ul li {
+  padding: 6px 0;
+  position: relative;
+  padding-left: 20px;
+}
+
+section#cv ul li::before {
+  content: "•";
+  color: #f8b500;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+/* 🌙 Efek Card (untuk kolom CV) */
+.card {
+  background-color: #fffaf3;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* 💬 Footer */
+footer {
+  font-size: 0.95rem;
+  color: #6c6c6c;
+  background-color: #fefbf6;
+  padding: 25px 0;
+  margin-top: 80px;
+  border-top: 2px solid #f8b500;
+}
+
+footer p strong {
+  color: #d88b00;
+}
+
+/* 🌿 Responsif */
+@media (max-width: 768px) {
+  .hero {
+    padding: 80px 15px;
+  }
+
+  .hero img {
+    width: 130px;
+    height: 130px;
+  }
+
+  section#cv {
+    padding: 40px 25px;
+  }
+}
